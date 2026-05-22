@@ -1,0 +1,164 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+}
+
+/* layout */
+.app {
+  max-width: 1000px;
+  margin: 40px auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stats {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+}
+
+/* main layout */
+main {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+/* glass cards */
+.card {
+  backdrop-filter: blur(15px);
+  background: rgba(255,255,255,0.05);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+}
+
+/* game area */
+.game {
+  flex: 2;
+}
+
+#question {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+/* answers */
+.answers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.answers button {
+  padding: 20px;
+  font-size: 22px;
+  border-radius: 15px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  transition: 0.2s;
+}
+
+/* unique colors */
+.answers button:nth-child(1) { background: #22c55e; }
+.answers button:nth-child(2) { background: #3b82f6; }
+.answers button:nth-child(3) { background: #a855f7; }
+.answers button:nth-child(4) { background: #f59e0b; }
+
+.answers button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 20px rgba(255,255,255,0.4);
+}
+
+/* buttons */
+.buttons {
+  margin-top: 20px;
+}
+
+.buttons button {
+  padding: 10px 20px;
+  margin-right: 10px;
+  border-radius: 10px;
+  border: none;
+  background: #111827;
+  color: white;
+  cursor: pointer;
+  font-style: italic;
+}
+
+.buttons button:hover {
+  background: #374151;
+}
+
+/* side panel */
+.side {
+  flex: 1;
+}
+
+.bar {
+  width: 100%;
+  height: 15px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+#timer-fill {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(to right, #22c55e, #4ade80);
+}
+
+#progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(to right, #3b82f6, #60a5fa);
+}
+
+/* end screen */
+.end-screen {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.end-card {
+  background: #111827;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.end-card button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  background: #22c55e;
+  color: white;
+}
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>🚀 Rekenmaster</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <header>
+      <h1>🚀 REKENMASTER</h1>
+      <div class="stats">
+        <div>Score: <span id="score">0</span></div>
+        <div>🔥 <span id="streak">0</span></div>
+        <div>Lvl <span id="level">1</span></div>
+      </div>
+    </header>
+
+    <main>
+
+      <div class="card game">
+        <h2 id="question">Press start</h2>
+        <div id="answers" class="answers"></div>
+
+        <div class="buttons">
+          <button onclick="startGame()">Start</button>
+          <button onclick="stopGame()">Stop</button>
+        </div>
+      </div>
+
+      <div class="card side">
+        <p>⏱ Time</p>
+        <div class="bar"><div id="timer-fill"></div></div>
+
+        <p>🚀 Progress</p>
+        <div class="bar"><div id="progress-fill"></div></div>
+      </div>
+
+    </main>
+
+  </div>
+
+  <!-- END SCREEN -->
+  <div id="endScreen" class="end-screen hidden">
+    <div class="end-card">
+      <h2 id="endTitle"></h2>
+      <p id="endScore"></p>
+      <button onclick="startGame()">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
